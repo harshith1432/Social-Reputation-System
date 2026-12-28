@@ -1,5 +1,7 @@
 # Social Reputation System 🌟
 
+[![CI](https://github.com/harshith1432/Social-Reputation-System/actions/workflows/ci.yml/badge.svg)](https://github.com/harshith1432/Social-Reputation-System/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) ![Python](https://img.shields.io/badge/python-3.12-blue.svg)
+
 A modern, production-ready reputation platform where users can rate each other via QR codes or phone number searches. Built with a focus on trust, transparency, and high-end UI/UX.
 
 ---
